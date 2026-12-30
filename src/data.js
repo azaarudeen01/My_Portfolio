@@ -2,7 +2,12 @@ import mealPlannerImage from "../Assets/images/projects/meal-planner.jpg";
 import geminiChatImage from "../Assets/images/projects/gemini-chat.jpg";
 import cmsDesignImage from "../Assets/images/projects/cms-design.jpg";
 import portfolioImage from "../Assets/images/projects/portfolio.jpg";
-
+import supplyChainImage from "../Assets/images/projects/supplyChainImage.jfif";
+import hotelBookingImage from "../Assets/images/projects/hotelanalysis.jfif";
+import jsd from "../Assets/certificates/juniorsoftware.pdf";
+import advancedJava from "../Assets/certificates/Advancedjava.pdf";
+import bigData from "../Assets/certificates/Bigdata.pdf";
+import dataStructures from "../Assets/certificates/Data Structure_nptel.pdf";
 export const profile = {
   name: "Azaarudeen A",
   phone: "+91 9514326374",
@@ -21,10 +26,10 @@ export const navigation = [
   ["Home", "home"],
   ["About", "about"],
   ["Skills", "skills"],
+  ["Experience", "experience"],
+  ["Projects", "work"],
   ["Certifications", "certifications"],
   ["Education", "education"],
-  ["Projects", "work"],
-  ["Experience", "experience"],
 ];
 
 export const skillGroups = [
@@ -89,7 +94,7 @@ export const certifications = [
   {
     name: "Data Structures using Java",
     icon: "fas fa-sitemap",
-    fileUrl: "",
+    fileUrl: dataStructures,
   },
   {
     name: "Claude Certified Associate",
@@ -99,8 +104,19 @@ export const certifications = [
   {
     name: "Junior Software Developer",
     icon: "fas fa-laptop-code",
-    fileUrl: "",
+    fileUrl: jsd,
   },
+  {
+    name: "Big Data Analytics using R Language",
+    icon: "fas fa-chart-line",
+    fileUrl: bigData,
+  },
+  {
+    name: "Advanced Java Programming",
+    icon: "fab fa-java",
+    fileUrl: advancedJava,  
+  },
+
 ];
 
 export const projects = [
@@ -111,8 +127,8 @@ export const projects = [
     image: portfolioImage,
     alt: "Portfolio website displayed on a laptop",
     stack: ["React", "Vite", "JavaScript", "CSS"],
-    projectUrl: "",
-    codeUrl: "",
+    projectUrl: "https://github.com/azaarudeen01/My_Portfolio",
+    codeUrl: "https://github.com/azaarudeen01/My_Portfolio",
   },
   {
     title: "AI-Powered Digital Meal Planner",
@@ -125,25 +141,35 @@ export const projects = [
     codeUrl: "",
   },
   {
+    title: "SupplyChain 360",
+    description:
+      "Developed a comprehensive supply chain management solution to optimize inventory tracking and logistics operations.",
+    image: supplyChainImage,
+    alt: "Supply chain management visualization",
+    stack: ["React", "ASP.NET", "MS SQL Server"],
+    projectUrl: "",
+    codeUrl: "",
+  },
+  {
     title: "ChatGPT Clone Using Gemini API",
     description:
       "Integrated Gemini API with custom backend endpoints for chatbot conversations and designed a clear, user-friendly chat interface.",
     image: geminiChatImage,
     alt: "Abstract artificial intelligence illustration",
     stack: ["React", "Node.js", "Express.js", "MongoDB", "Gemini API"],
-    projectUrl: "",
+    projectUrl: "https://github.com/Azaarudeen/AI-Mate-Gemini-AI-clone-",
     codeUrl: "https://github.com/Azaarudeen/AI-Mate-Gemini-AI-clone-",
   },
   {
-    title: "College Administration CMS UI/UX",
+    title: "Hotel Booking Analysis",
     description:
-      "Designed workflows and screens for a college administration CMS, tailored to administrators, instructors, and students.",
-    image: cmsDesignImage,
-    alt: "UI and UX design wireframes on a desk",
-    stack: ["Figma", "Penpot", "Miro"],
-    projectUrl: "",
-    codeUrl: "",
-  },
+      "Analyzed hotel booking data to identify trends, patterns, and insights for better decision-making in the hospitality industry.",
+    image: hotelBookingImage,
+    alt: "Hotel booking analysis visualization",
+    stack: ["Python", "Pandas", "NumPy", "Matplotlib"],
+    projectUrl: "https://github.com/Azaarudeen/Hotel-booking-analysis-project",
+    codeUrl: "https://github.com/Azaarudeen/Hotel-booking-analysis-project",
+  }
 ];
 
 export const experiences = [
@@ -152,12 +178,23 @@ export const experiences = [
     company: "Cognizant Technology Solutions",
     location: "Chennai, India",
     period: "April 2026 - Present",
-    responsibilities: [
-      "Completed full-stack training in .NET backend development and React frontend development before project assignment.",
-      "Performed UI and functional testing on a medical healthcare application, verifying screens, user flows, and features.",
-      "Executed test cases, compared expected and actual UI behavior, and reported defects found during testing.",
-      "Re-tested fixes to confirm functionality before sign-off.",
-    ],
+    responsibilities: [],
     fileUrl: "",
   },
+  {
+    role: "Full Stack Developer Intern",
+    company: "Durga Techn",
+    location: "Coimbatore, India",
+    period: "January 2024",
+    responsibilities: [],
+    fileUrl: "",
+  },
+  {
+    role: "Robotics Intern",
+    company: "Kodacy",
+    location: "Remote",
+    period: "July 2023",
+    responsibilities: [],
+    fileUrl: "",
+  }
 ];
