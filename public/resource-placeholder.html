@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio link not added yet</title>
+    <style>
+      :root {
+        color: #202020;
+        background: #f3eff8;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        display: grid;
+        min-height: 100vh;
+        margin: 0;
+        place-items: center;
+      }
+
+      main {
+        width: min(52rem, calc(100% - 4rem));
+        padding: 3rem;
+        border-radius: 1.2rem;
+        background: #fff;
+        box-shadow: 0 0.5rem 2rem rgb(0 0 0 / 12%);
+      }
+
+      h1 {
+        color: #57059e;
+      }
+
+      a {
+        color: #57059e;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p id="resource-kind">Portfolio resource</p>
+      <h1 id="resource-name">Link not added yet</h1>
+      <p>
+        This item does not have a link or certificate file yet. Add its URL or
+        file path to the matching entry in <code>src/data.js</code>.
+      </p>
+      <a href="./">Return to portfolio</a>
+    </main>
+    <script>
+      const params = new URLSearchParams(window.location.search);
+      document.querySelector("#resource-kind").textContent =
+        params.get("kind") || "Portfolio resource";
+      document.querySelector("#resource-name").textContent =
+        params.get("name") || "Link not added yet";
+    </script>
+  </body>
+</html>

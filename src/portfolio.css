@@ -1,0 +1,472 @@
+* {
+  text-transform: none;
+}
+
+html {
+  scroll-padding-top: 7rem;
+}
+
+a:focus-visible,
+button:focus-visible,
+.skill-track:focus-visible,
+.project-track:focus-visible {
+  outline: 3px solid #f68c09;
+  outline-offset: 3px;
+}
+
+header .logo {
+  white-space: nowrap;
+}
+
+.menu-toggle {
+  display: none;
+  padding: 0.5rem;
+  background: transparent;
+}
+
+.home .content h1 {
+  color: #002057;
+  font-size: clamp(3.6rem, 5vw, 5.2rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.home .content p {
+  max-width: 58rem;
+}
+
+.home .content p span {
+  color: #b20e22;
+}
+
+.home .content p .typing-text {
+  border-right: 0.2rem solid currentColor;
+  padding-right: 0.3rem;
+  animation: typing-caret 0.8s steps(1) infinite;
+}
+
+@keyframes typing-caret {
+  50% {
+    border-color: transparent;
+  }
+}
+
+.home .btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  line-height: 1.2;
+}
+
+.share-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.share-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4.4rem;
+  height: 4.4rem;
+  border-radius: 50%;
+  background: #09011b;
+  color: #fff;
+  font-size: 2rem;
+}
+
+.share-links a:hover {
+  background: #0685da;
+  transform: translateY(-2px);
+}
+
+.hero-socials {
+  margin-top: 2rem;
+}
+
+.about .content .box-container a {
+  color: inherit;
+}
+
+.about .content .box-container a:hover,
+.footer .box-container .box p a:hover {
+  color: #da0416;
+}
+
+.skills .container .bar .info span {
+  text-align: center;
+}
+
+.skills .container {
+  width: min(120rem, 92%);
+  margin: 2rem auto 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+}
+
+.skills .container .row {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 1rem 0 1.6rem;
+  gap: 2rem;
+  margin: 0;
+  scroll-padding-inline: 0;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #d7c1ed transparent;
+}
+
+.skills .container .row::-webkit-scrollbar,
+.work .box-container.project-track::-webkit-scrollbar {
+  height: 0.8rem;
+}
+
+.skills .container .row::-webkit-scrollbar-thumb,
+.work .box-container.project-track::-webkit-scrollbar-thumb {
+  border-radius: 1rem;
+  background: #d7c1ed;
+}
+
+.auto-carousel {
+  width: 100%;
+}
+
+.skills .container .row.skill-track.auto-scrolling,
+.work .box-container.project-track.auto-scrolling {
+  scroll-snap-type: none;
+}
+
+.skill-group {
+  flex: 0 0 clamp(28rem, 32vw, 36rem);
+  overflow: hidden;
+  border-radius: 1.2rem;
+  background: #fff;
+  color: #202020;
+  box-shadow: 0 0.6rem 1.8rem rgb(0 0 0 / 18%);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.skill-group:hover {
+  transform: translateY(-0.4rem);
+  box-shadow: 0 1rem 2.4rem rgb(0 0 0 / 24%);
+}
+
+.skill-group > img {
+  display: block;
+  width: 100%;
+  height: 17rem;
+  object-fit: cover;
+}
+
+.skill-group-content {
+  padding: 1.8rem;
+}
+
+.skill-group-content h3 {
+  margin-bottom: 1.2rem;
+  color: #25213a;
+  font-size: 1.8rem;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-tags li {
+  padding: 0.6rem 1rem;
+  border-radius: 1.6rem;
+  background: #f0e9f8;
+  color: #3b1261;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(2.4rem);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.certifications {
+  min-height: auto;
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+.certifications .certification-info {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.certifications .certificate-link {
+  color: inherit;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.certifications .certificate-link:hover {
+  transform: translateY(-2px);
+}
+
+.certifications .certificate-action {
+  color: #57059e;
+  font-size: 1.3rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2rem;
+}
+
+.experience .content .desc > a {
+  color: #57059e;
+  font-size: 1.3rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2rem;
+}
+
+.work .box-container .box .content {
+  top: 82%;
+}
+
+.work .box-container.project-track {
+  flex-wrap: nowrap;
+  gap: 1.5rem;
+  margin: 2rem 0;
+  padding: 1rem 0 2rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #d7c1ed transparent;
+}
+
+.work .box-container.project-track .box {
+  flex: 0 0 min(42rem, 86vw);
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.work .box-container .box:hover .content {
+  top: 0;
+}
+
+.work .desc .project-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.2rem;
+}
+
+.work .desc .project-stack span {
+  padding: 0.4rem 0.9rem;
+  border-radius: 1.2rem;
+  background: #e8e1f1;
+  color: #3b1261;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.work .desc .btns {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.work .desc .btns .btn {
+  margin-right: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+}
+
+.experience .timeline {
+  max-width: 100rem;
+}
+
+.experience .content .desc {
+  padding-right: 1.5rem;
+}
+
+.experience .content .desc ul {
+  padding: 0 1.5rem 0 2rem;
+  list-style: disc;
+}
+
+.experience .content .desc li {
+  margin-top: 0.7rem;
+  font-size: 1.3rem;
+}
+
+.footer .box-container .box p {
+  overflow-wrap: anywhere;
+}
+
+.footer .share-links {
+  padding-top: 1rem;
+}
+
+.footer .box-container .box .share-links a {
+  display: inline-flex;
+}
+
+.footer .credit {
+  text-transform: none;
+}
+
+#scroll-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#scroll-top i {
+  font-size: 2.4rem;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+    color: #18023f;
+    cursor: pointer;
+    font-size: 2.8rem;
+  }
+
+  header .navbar ul li {
+    width: 100%;
+  }
+
+  .home .content,
+  .home .image {
+    flex-basis: 100%;
+  }
+
+  .home .image img {
+    width: min(100%, 48rem);
+    margin-top: 1rem;
+  }
+
+  .work .box-container {
+    margin: 2rem 0;
+  }
+
+  .work .box-container .box {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+  }
+
+  .work .box-container .box img {
+    height: 22rem;
+  }
+
+  .work .box-container .box .content,
+  .work .box-container .box:hover .content {
+    position: static;
+    height: auto;
+    min-height: 0;
+  }
+
+  .work .box-container .box .content .tag {
+    min-height: 4.5rem;
+    height: auto;
+    padding: 0.8rem 1rem;
+  }
+
+  .work .box-container .box .desc {
+    margin: 1.5rem;
+  }
+
+  .experience .timeline::after {
+    left: 3.1rem;
+  }
+
+  .experience .container,
+  .experience .left {
+    left: 0;
+    width: 100%;
+    padding: 1rem 1rem 1rem 7rem;
+  }
+
+  .experience .container::after {
+    right: auto;
+    left: 1.5rem;
+  }
+
+  .experience .left::before {
+    right: auto;
+    left: 5.1rem;
+    border-width: 10px 10px 10px 0;
+    border-color: transparent #f68c09 transparent transparent;
+  }
+}
+
+@media (max-width: 450px) {
+  header {
+    padding-right: 6%;
+    padding-left: 6%;
+  }
+
+  header .logo {
+    font-size: 1.7rem;
+  }
+
+  .heading {
+    font-size: 2.8rem;
+  }
+
+  .skills .container .row {
+    gap: 1.4rem;
+  }
+
+  .skill-group {
+    min-width: 0;
+    flex-basis: min(28rem, 86vw);
+  }
+
+  .work .box-container.project-track .box {
+    flex-basis: min(36rem, 86vw);
+  }
+
+  .certifications .box-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .home .content p .typing-text {
+    animation: none;
+  }
+
+  .skills .container .row,
+  .work .box-container.project-track {
+    scroll-behavior: auto;
+  }
+}
